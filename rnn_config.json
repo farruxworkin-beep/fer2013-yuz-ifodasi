@@ -1,0 +1,27 @@
+{
+  "hidden": 160,
+  "T": 48,
+  "F": 48,
+  "models": {
+    "SimpleRNN": {
+      "file": "rnn_simplernn.pth",
+      "test_acc": 0.2733,
+      "macro_f1": 0.1102
+    },
+    "LSTM": {
+      "file": "rnn_lstm.pth",
+      "test_acc": 0.3734,
+      "macro_f1": 0.2831
+    },
+    "GRU": {
+      "file": "rnn_gru.pth",
+      "test_acc": 0.4342,
+      "macro_f1": 0.3397
+    },
+    "BiLSTM": {
+      "file": "rnn_bilstm.pth",
+      "test_acc": 0.3906,
+      "macro_f1": 0.2826
+    }
+  }
+}
